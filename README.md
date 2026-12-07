@@ -18,23 +18,20 @@ I enjoy solving complex engineering problems and turning ideas into reliable, pr
 
 **Native iOS Development**
 - Swift
+- Objective C
 - SwiftUI
 - UIKit
-- Core Bluetooth / BLE
-- AVFoundation
-- ImageIO
 
 **Web & Cross-Platform Development**
 - React
 - React Native
-- Ionic
+- React + Ionic
 - TypeScript
 
 **Backend & Database**
 - Supabase
 - Firebase
-- Python
-- Flask
+- Python + Flask
 - PostgreSQL
 
 **Other Technologies**
