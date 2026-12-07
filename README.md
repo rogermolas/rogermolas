@@ -2,8 +2,13 @@
 
 ### Software Consultant
 
-Mobile and full-stack developer specializing in iOS, Swift, SwiftUI, UIKit, ReactJS + Ionic, BLE, ImageIO, Python, and MicroPython.
+Senior iOS Developer with 14 years of experience building native iOS apps using Swift, SwiftUI, and UIKit. Skilled in app architecture, UI development, performance optimization, and product delivery.
 
+I've worked as a Principal iOS Developer for US-based SaaS companies in telecommunications and micromobility.
+
+I also build web apps, SaaS platforms, and dashboards using React, Ionic, and TypeScript, with backend experience in Supabase, Firebase, and Python/Flask.
+
+I combine native iOS expertise with full-stack skills to turn ideas into reliable, production-ready products.
 ---
 
 ## 🚀 Tech Stack
